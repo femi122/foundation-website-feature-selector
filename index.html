@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foundation Website Builder</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .feature-card:hover {
+      transform: translateY(-5px);
+      transition: transform 0.3s ease-in-out;
+    }
+    input[type="checkbox"] {
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border: 2px solid #e5e7eb;
+      border-radius: 6px;
+      position: relative;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+    }
+    input[type="checkbox"]:hover {
+      border-color: #3b82f6;
+    }
+    input[type="checkbox"]:checked {
+      background-color: #3b82f6;
+      border-color: #3b82f6;
+    }
+    input[type="checkbox"]:checked::after {
+      content: '✓';
+      color: white;
+      font-size: 14px;
+      font-weight: bold;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .proposal-btn {
+      transition: all 0.3s ease;
+    }
+    .proposal-btn:hover {
+      transform: scale(1.05);
+    }
+    .confirmation-message {
+      animation: fadeOut 3s ease-in-out forwards;
+    }
+    @keyframes fadeOut {
+      0% { opacity: 1; }
+      80% { opacity: 1; }
+      100% { opacity: 0; display: none; }
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-r from-blue-900 via-blue-700 to-blue-500 text-white py-20 shadow-xl">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h1 class="text-5xl md:text-6xl font-black mb-6 leading-tight">Build Your Foundation Website</h1>
+      <p class="text-xl md:text-2xl opacity-90 max-w-2xl mx-auto">Select the features you need and see your total instantly. Tailored for impact-driven organizations.</p>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">Choose Your Features</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Feature Cards -->
+      <label class="feature-card bg-white rounded-2xl shadow-lg p-6 cursor-pointer block">
+        <div class="flex items-start space-x-4">
+          <input type="checkbox" id="feature-donation" value="140000" class="mt-1 feature-checkbox">
+          <div class="flex-1 min-w-0">
+            <i data-lucide="credit-card" class="w-6 h-6 text-blue-600 mb-3 block"></i>
+            <h3 class="font-bold text-lg text-gray-900 mb-2">Donation & Payment Gateway</h3>
+            <p class="text-gray-600 text-sm mb-3 leading-relaxed">Secure donations with Paystack/Flutterwave/Stripe integration.</p>
+            <p class="text-blue-700 font-bold text-base">₦140,000</p>
+          </div>
+        </div>
+      </label>
+
+      <label class="feature-card bg-white rounded-2xl shadow-lg p-6 cursor-pointer block">
+        <div class="flex items-start space-x-4">
+          <input type="checkbox" id="feature-volunteer" value="90000" class="mt-1 feature-checkbox">
+          <div class="flex-1 min-w-0">
+            <i data-lucide="users" class="w-6 h-6 text-blue-600 mb-3 block"></i>
+            <h3 class="font-bold text-lg text-gray-900 mb-2">Volunteer & Membership System</h3>
+            <p class="text-gray-600 text-sm mb-3 leading-relaxed">Allow people to sign up as volunteers or members.</p>
+            <p class="text-blue-700 font-bold text-base">₦90,000</p>
+          </div>
+        </div>
+      </label>
+
+      <label class="feature-card bg-white rounded-2xl shadow-lg p-6 cursor-pointer block">
+        <div class="flex items-start space-x-4">
+          <input type="checkbox" id="feature-blog" value="110000" class="mt-1 feature-checkbox">
+          <div class="flex-1 min-w-0">
+            <i data-lucide="newspaper" class="w-6 h-6 text-blue-600 mb-3 block"></i>
+            <h3 class="font-bold text-lg text-gray-900 mb-2">Blog & News Updates</h3>
+            <p class="text-gray-600 text-sm mb-3 leading-relaxed">Post updates, news, and impact stories with an easy CMS.</p>
+            <p class="text-blue-700 font-bold text-base">₦110,000</p>
+          </div>
+        </div>
+      </label>
+
+      <label class="feature-card bg-white rounded-2xl shadow-lg p-6 cursor-pointer block">
+        <div class="flex items-start space-x-4">
+          <input type="checkbox" id="feature-email" value="90000" class="mt-1 feature-checkbox">
+          <div class="flex-1 min-w-0">
+            <i data-lucide="mail" class="w-6 h-6 text-blue-600 mb-3 block"></i>
+            <h3 class="font-bold text-lg text-gray-900 mb-2">Email Subscription & Newsletter</h3>
+            <p class="text-gray-600 text-sm mb-3 leading-relaxed">Collect emails and send regular newsletters automatically.</p>
+            <p class="text-blue-700 font-bold text-base">₦90,000</p>
+          </div>
+        </div>
+      </label>
+
+      <label class="feature-card bg-white rounded-2xl shadow-lg p-6 cursor-pointer block">
+        <div class="flex items-start space-x-4">
+          <input type="checkbox" id="feature-events" value="100000" class="mt-1 feature-checkbox">
+          <div class="flex-1 min-w-0">
+            <i data-lucide="calendar" class="w-6 h-6 text-blue-600 mb-3 block"></i>
+            <h3 class="font-bold text-lg text-gray-900 mb-2">Events Calendar & Ticketing</h3>
+            <p class="text-gray-600 text-sm mb-3 leading-relaxed">Manage upcoming events, RSVP, and ticketing system.</p>
+            <p class="text-blue-700 font-bold text-base">₦100,000</p>
+          </div>
+        </div>
+      </label>
+
+      <label class="feature-card bg-white rounded-2xl shadow-lg p-6 cursor-pointer block">
+        <div class="flex items-start space-x-4">
+          <input type="checkbox" id="feature-language" value="80000" class="mt-1 feature-checkbox">
+          <div class="flex-1 min-w-0">
+            <i data-lucide="globe" class="w-6 h-6 text-blue-600 mb-3 block"></i>
+            <h3 class="font-bold text-lg text-gray-900 mb-2">Multi-Language Support</h3>
+            <p class="text-gray-600 text-sm mb-3 leading-relaxed">Reach a wider audience with automatic translations.</p>
+            <p class="text-blue-700 font-bold text-base">₦80,000</p>
+          </div>
+        </div>
+      </label>
+
+      <label class="feature-card bg-white rounded-2xl shadow-lg p-6 cursor-pointer block">
+        <div class="flex items-start space-x-4">
+          <input type="checkbox" id="feature-gallery" value="80000" class="mt-1 feature-checkbox">
+          <div class="flex-1 min-w-0">
+            <i data-lucide="image" class="w-6 h-6 text-blue-600 mb-3 block"></i>
+            <h3 class="font-bold text-lg text-gray-900 mb-2">Photo & Video Gallery</h3>
+            <p class="text-gray-600 text-sm mb-3 leading-relaxed">Showcase your foundation’s work with stunning galleries.</p>
+            <p class="text-blue-700 font-bold text-base">₦80,000</p>
+          </div>
+        </div>
+      </label>
+
+      <label class="feature-card bg-white rounded-2xl shadow-lg p-6 cursor-pointer block">
+        <div class="flex items-start space-x-4">
+          <input type="checkbox" id="feature-dashboard" value="120000" class="mt-1 feature-checkbox">
+          <div class="flex-1 min-w-0">
+            <i data-lucide="bar-chart-3" class="w-6 h-6 text-blue-600 mb-3 block"></i>
+            <h3 class="font-bold text-lg text-gray-900 mb-2">Impact Dashboard</h3>
+            <p class="text-gray-600 text-sm mb-3 leading-relaxed">Show statistics and progress with beautiful charts.</p>
+            <p class="text-blue-700 font-bold text-base">₦120,000</p>
+          </div>
+        </div>
+      </label>
+
+      <label class="feature-card bg-white rounded-2xl shadow-lg p-6 cursor-pointer block">
+        <div class="flex items-start space-x-4">
+          <input type="checkbox" id="feature-chat" value="90000" class="mt-1 feature-checkbox">
+          <div class="flex-1 min-w-0">
+            <i data-lucide="message-circle" class="w-6 h-6 text-blue-600 mb-3 block"></i>
+            <h3 class="font-bold text-lg text-gray-900 mb-2">Chat & Support</h3>
+            <p class="text-gray-600 text-sm mb-3 leading-relaxed">Live chat & inquiry system for donors and visitors.</p>
+            <p class="text-blue-700 font-bold text-base">₦90,000</p>
+          </div>
+        </div>
+      </label>
+
+      <label class="feature-card bg-white rounded-2xl shadow-lg p-6 cursor-pointer block">
+        <div class="flex items-start space-x-4">
+          <input type="checkbox" id="feature-seo" value="70000" class="mt-1 feature-checkbox">
+          <div class="flex-1 min-w-0">
+            <i data-lucide="search" class="w-6 h-6 text-blue-600 mb-3 block"></i>
+            <h3 class="font-bold text-lg text-gray-900 mb-2">SEO & Analytics Setup</h3>
+            <p class="text-gray-600 text-sm mb-3 leading-relaxed">Rank high on Google and track visitors with analytics.</p>
+            <p class="text-blue-700 font-bold text-base">₦70,000</p>
+          </div>
+        </div>
+      </label>
+
+      <label class="feature-card bg-white rounded-2xl shadow-lg p-6 cursor-pointer block">
+        <div class="flex items-start space-x-4">
+          <input type="checkbox" id="feature-hosting" value="70000" class="mt-1 feature-checkbox">
+          <div class="flex-1 min-w-0">
+            <i data-lucide="server" class="w-6 h-6 text-blue-600 mb-3 block"></i>
+            <h3 class="font-bold text-lg text-gray-900 mb-2">Hosting & Domain Setup</h3>
+            <p class="text-gray-600 text-sm mb-3 leading-relaxed">Reliable hosting and custom domain for your website.</p>
+            <p class="text-blue-700 font-bold text-base">₦70,000</p>
+          </div>
+        </div>
+      </label>
+
+    </div>
+  </section>
+
+  <!-- Total Section -->
+  <section class="bg-gray-100 py-16">
+    <div class="max-w-3xl mx-auto px-6">
+      <div class="bg-white rounded-2xl shadow-xl p-10 text-center">
+        <h2 class="text-3xl font-bold mb-6 text-gray-900">Your Custom Total</h2>
+        <p class="text-5xl md:text-6xl font-black text-blue-700 mb-8">₦<span id="totalPrice">0</span></p>
+        <div id="confirmation-message" class="mb-4"></div>
+        <button id="request-proposal" class="proposal-btn bg-blue-700 hover:bg-blue-800 text-white px-8 py-4 rounded-xl shadow-lg text-lg font-semibold">Request Proposal</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- JS -->
+  <script>
+    // Initialize icons
+    lucide.createIcons();
+
+    const checkboxes = document.querySelectorAll('.feature-checkbox');
+    const totalPriceEl = document.getElementById('totalPrice');
+    const requestButton = document.getElementById('request-proposal');
+    const confirmationMessage = document.getElementById('confirmation-message');
+
+    function formatPrice(num) {
+      return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    }
+
+    checkboxes.forEach(checkbox => {
+      checkbox.addEventListener('change', () => {
+        let total = 0;
+        checkboxes.forEach(cb => {
+          if (cb.checked) total += parseInt(cb.value);
+        });
+        totalPriceEl.textContent = formatPrice(total);
+      });
+    });
+
+    requestButton.addEventListener('click', () => {
+      const selectedFeatures = [];
+      checkboxes.forEach(checkbox => {
+        if (checkbox.checked) {
+          const featureCard = checkbox.closest('.feature-card');
+          const featureName = featureCard.querySelector('h3').textContent;
+          const featurePrice = parseInt(checkbox.value);
+          selectedFeatures.push({ name: featureName, price: featurePrice });
+        }
+      });
+      localStorage.setItem('selectedFeatures', JSON.stringify(selectedFeatures));
+      confirmationMessage.innerHTML = '<div class="confirmation-message bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-medium">Selections saved! Ready to request your proposal.</div>';
+      setTimeout(() => {
+        confirmationMessage.innerHTML = '';
+      }, 3000);
+    });
+  </script>
+</body>
+</html>
